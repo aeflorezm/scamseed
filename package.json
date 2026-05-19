@@ -1,0 +1,27 @@
+{
+  "name": "scamseed",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "LatAm-first scam campaign intelligence from one suspicious link.",
+  "engines": {
+    "node": ">=24 <25"
+  },
+  "packageManager": "npm@11.12.1",
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "build": "tsc -b packages/brand-dictionary packages/core apps/cli",
+    "clean": "tsc -b --clean packages/brand-dictionary packages/core apps/cli",
+    "scan": "node apps/cli/dist/index.js scan",
+    "test": "npm run build && node --test \"packages/*/dist/**/*.test.js\" \"apps/*/test/**/*.test.mjs\"",
+    "typecheck": "tsc -b packages/brand-dictionary packages/core apps/cli --pretty false",
+    "verify": "npm run clean && npm run typecheck && npm test && npm run build"
+  },
+  "devDependencies": {
+    "@types/node": "^24.10.1",
+    "typescript": "^5.9.3"
+  }
+}

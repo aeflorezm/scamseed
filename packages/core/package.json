@@ -1,0 +1,20 @@
+{
+  "name": "@scamseed/core",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Core scanner, collectors, scoring, and reports for ScamSeed.",
+  "exports": {
+    ".": {
+      "types": "./dist/src/index.d.ts",
+      "default": "./dist/src/index.js"
+    }
+  },
+  "types": "./dist/src/index.d.ts",
+  "files": ["dist"],
+  "scripts": {
+    "build": "tsc -b"
+  },
+  "dependencies": {
+    "@scamseed/brand-dictionary": "0.1.0"
+  }
+}

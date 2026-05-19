@@ -1,0 +1,17 @@
+{
+  "name": "@scamseed/brand-dictionary",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "LatAm financial brand dictionary for ScamSeed.",
+  "exports": {
+    ".": {
+      "types": "./dist/src/index.d.ts",
+      "default": "./dist/src/index.js"
+    }
+  },
+  "types": "./dist/src/index.d.ts",
+  "files": ["dist"],
+  "scripts": {
+    "build": "tsc -b"
+  }
+}

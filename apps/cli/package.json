@@ -1,0 +1,15 @@
+{
+  "name": "@scamseed/cli",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "ScamSeed command-line scanner.",
+  "bin": {
+    "scamseed": "./dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc -b"
+  },
+  "dependencies": {
+    "@scamseed/core": "0.1.0"
+  }
+}
